@@ -1,0 +1,40 @@
+.pagination {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: auto;
+
+    &__button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 34px;
+        height: 34px;
+        border-radius: 50%;
+        font-size: 18px;
+        font-weight: 600;
+        transition: color 250ms;
+
+        &:hover {
+            color: $main-color;
+        }
+
+        &--active, &--active:hover {
+            background-color: $main-color;
+            color: $second-title-color;
+        }
+
+        &--prev, &--next {
+            color: $main-color;
+
+            &:disabled {
+                color: $border-color;
+                cursor: default;
+            }
+        }
+
+        &--prev svg {
+            transform: rotate(180deg);
+        }
+    }
+}

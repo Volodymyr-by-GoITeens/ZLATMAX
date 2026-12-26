@@ -1,0 +1,50 @@
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    margin: 0 auto;
+    width: 1590px;
+    max-width: calc(100% - 40px);
+}
+
+body {
+    background-color: $bg-color;
+    font-family: $main-font;
+    color: $title-color;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+
+    &.no-scroll {
+        overflow: hidden;
+    }
+}
+
+button {
+    cursor: pointer;
+    font-family: $main-font;
+    color: inherit;
+}
+
+input, select {
+    font-family: $main-font;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+}
+
+svg {
+    flex-shrink: 0;
+}
+
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
+    outline: 2px solid $main-color;
+    outline-offset: 2px;
+}

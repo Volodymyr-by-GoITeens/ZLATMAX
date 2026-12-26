@@ -1,0 +1,29 @@
+.breadcrumbs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+    color: $text-color;
+
+    &__item {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+
+        a:hover {
+            color: $main-color;
+        }
+
+        &:not(:last-child)::after {
+            content: '';
+            width: 8px;
+            height: 8px;
+            border-top: 2px solid $title-color;
+            border-right: 2px solid $title-color;
+            transform: rotate(45deg);
+        }
+
+        &--active {
+            color: $main-color;
+        }
+    }
+}

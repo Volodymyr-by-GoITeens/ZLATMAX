@@ -1,0 +1,215 @@
+.topbar {
+    background-color: $dark-color;
+    color: $second-title-color;
+
+    &__container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 66px;
+    }
+
+    &__list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 54px;
+    }
+
+    &__link, &__account {
+        transition: color 250ms;
+
+        &:hover {
+            color: $main-color;
+        }
+    }
+
+    &__account {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        font-size: 18px;
+        font-weight: 600;
+    }
+}
+
+.header {
+    &__main {
+        background-color: $header-color;
+    }
+
+    &__container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px 40px;
+        min-height: 90px;
+    }
+
+    &__form {
+        position: relative;
+        width: 378px;
+        margin: 0 auto 0 118px;
+    }
+
+    &__input {
+        width: 100%;
+        height: 42px;
+        padding: 0 15px 0 42px;
+        border: 1px solid $text-color;
+        border-radius: 3px;
+        background-color: rgba(0, 0, 0, 0.03);
+        font-size: 15px;
+        font-weight: 500;
+        color: $title-color;
+
+        &::placeholder {
+            color: $text-color;
+        }
+    }
+
+    &__search-icon {
+        position: absolute;
+        top: 12px;
+        left: 14px;
+        color: $text-color;
+        pointer-events: none;
+    }
+
+    &__city {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 18px;
+        font-weight: 600;
+    }
+
+    &__phone {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        font-size: 18px;
+        font-weight: 600;
+        white-space: nowrap;
+    }
+
+    &__callback {
+        color: $main-color;
+        font-weight: 700;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+
+    &__favorites, &__cart-icon {
+        position: relative;
+    }
+
+    &__favorites {
+        fill: none;
+
+        svg {
+            display: block;
+        }
+    }
+
+    &__cart {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        text-align: left;
+    }
+
+    &__count {
+        position: absolute;
+        top: -6px;
+        right: -8px;
+        min-width: 18px;
+        height: 18px;
+        padding: 0 4px;
+        border-radius: 9px;
+        background-color: $main-color;
+        color: $second-title-color;
+        font-size: 11px;
+        line-height: 18px;
+        text-align: center;
+
+        &--hidden {
+            display: none;
+        }
+    }
+
+    &__sum {
+        display: block;
+    }
+
+    &__order {
+        color: $main-color;
+        white-space: nowrap;
+    }
+}
+
+@media (max-width: 1500px) {
+    .header__form {
+        width: 260px;
+        margin-left: 0;
+    }
+
+    .header__container {
+        gap: 20px 24px;
+    }
+}
+
+@media (max-width: 1240px) {
+    .header__container {
+        flex-wrap: wrap;
+        padding: 16px 0;
+    }
+
+    .header__form {
+        order: 1;
+        width: 100%;
+        margin: 0;
+    }
+}
+
+@media (max-width: 900px) {
+    .topbar__container {
+        padding: 12px 0;
+        gap: 16px;
+    }
+
+    .topbar__list {
+        gap: 6px 18px;
+        font-size: 14px;
+    }
+
+    .topbar__account {
+        font-size: 0;
+        gap: 0;
+    }
+
+    .header__city, .header__order {
+        display: none;
+    }
+}
+
+@media (max-width: 560px) {
+    .header__container {
+        justify-content: space-between;
+        gap: 14px;
+    }
+
+    .header__logo {
+        width: 150px;
+
+        img {
+            height: auto;
+        }
+    }
+
+    .header__phone {
+        order: 1;
+        width: 100%;
+    }
+}

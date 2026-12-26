@@ -1,0 +1,1 @@
+https://www.figma.com/design/9HSdaMFPkJ3gANCU1u7oJA/zlatmax--?node-id=0-1

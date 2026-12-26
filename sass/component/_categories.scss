@@ -1,0 +1,110 @@
+.categories {
+    padding-top: 100px;
+
+    &__list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    &__item {
+        position: relative;
+        width: calc((100% - 60px) / 3);
+        height: 293px;
+        padding: 32px 30px;
+        overflow: hidden;
+        background-color: $bg-color;
+        box-shadow: $shadow;
+        transition: box-shadow 250ms;
+
+        &:hover {
+            box-shadow: 0px 6px 28px 0px rgba(0, 0, 0, 0.2);
+        }
+    }
+
+    &__title {
+        @include card-title;
+        @include yellow-line;
+        position: relative;
+        z-index: 1;
+
+        a:hover {
+            color: $main-color;
+        }
+    }
+
+    &__links {
+        position: relative;
+        z-index: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+        margin-top: 36px;
+        font-size: 18px;
+        line-height: 26px;
+    }
+
+    &__link {
+        position: relative;
+        padding-left: 22px;
+
+        &::before {
+            content: '';
+            position: absolute;
+            top: 10px;
+            left: 0;
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background-color: $main-color;
+        }
+
+        &:hover {
+            color: $main-color;
+        }
+    }
+
+    &__img {
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        max-width: 55%;
+        height: auto;
+    }
+}
+
+@media (max-width: 1500px) {
+    .categories__title {
+        font-size: 20px;
+    }
+
+    .categories__img {
+        max-width: 45%;
+    }
+}
+
+@media (max-width: 1240px) {
+    .categories__item {
+        width: calc((100% - 30px) / 2);
+    }
+}
+
+@media (max-width: 760px) {
+    .categories {
+        padding-top: 60px;
+
+        &__item {
+            width: 100%;
+            padding: 24px 20px;
+        }
+
+        &__title {
+            font-size: 20px;
+        }
+
+        &__img {
+            max-width: 50%;
+        }
+    }
+}

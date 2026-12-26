@@ -1,0 +1,162 @@
+.hero {
+    position: relative;
+    background: $dark-color url('../images/hero-bg.jpg') center / cover no-repeat;
+    color: $second-title-color;
+
+    &::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        bottom: 18px;
+        left: 0;
+        width: 100%;
+        background:
+            linear-gradient(90deg, rgba(255, 255, 255, 0.12) 1px, transparent 1px 130px, rgba(255, 255, 255, 0.12) 130px 131px, transparent 131px) 266px 0 / 389px 100%;
+    }
+
+    &__container {
+        position: relative;
+        display: flex;
+        justify-content: space-between;
+        gap: 30px;
+        min-height: 541px;
+    }
+
+    &__info {
+        width: 850px;
+        padding-top: 36px;
+    }
+
+    &__headline {
+        min-height: 122px;
+        font-size: 36px;
+        font-weight: 500;
+        line-height: 61px;
+        letter-spacing: 2px;
+
+        b {
+            font-weight: 700;
+        }
+    }
+
+    &__text {
+        min-height: 90px;
+        margin-top: 24px;
+        color: $footer-text-color;
+        font-size: 19px;
+        line-height: 30px;
+        letter-spacing: 1px;
+    }
+
+    &__button {
+        @include yellow-button;
+        width: 228px;
+        margin-top: 58px;
+        font-size: 20px;
+    }
+
+    &__slider {
+        display: flex;
+        align-items: center;
+        gap: 32px;
+        margin-top: 40px;
+    }
+
+    .hero__dots {
+        margin: 0;
+    }
+
+    &__number {
+        font-size: 18px;
+        font-weight: 600;
+    }
+
+    &__current {
+        color: $main-color;
+        font-size: 24px;
+    }
+
+    &__img {
+        flex-shrink: 0;
+        width: 610px;
+        height: 541px;
+        margin: 5px -40px 0 0;
+    }
+}
+
+.benefits {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px 30px;
+    padding: 24px 10px 60px;
+
+    &__item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 14px;
+        text-align: center;
+    }
+
+    &__text {
+        font-size: 20px;
+        line-height: 32px;
+    }
+}
+
+@media (max-width: 1500px) {
+    .hero__img {
+        flex-shrink: 1;
+        width: 45%;
+        height: auto;
+        margin-right: 0;
+        align-self: center;
+    }
+}
+
+@media (max-width: 1000px) {
+    .hero__container {
+        flex-direction: column;
+    }
+
+    .hero__info {
+        width: 100%;
+    }
+
+    .hero__img {
+        width: 100%;
+        max-width: 520px;
+    }
+
+    .hero__headline {
+        min-height: 0;
+        font-size: 26px;
+        line-height: 40px;
+        letter-spacing: 0.5px;
+    }
+
+    .hero__text {
+        font-size: 16px;
+        line-height: 26px;
+        letter-spacing: 0;
+    }
+
+    .hero__button {
+        margin-top: 32px;
+    }
+
+    .benefits {
+        flex-wrap: wrap;
+
+        &__item {
+            width: calc(50% - 15px);
+        }
+
+        &__text {
+            font-size: 15px;
+            line-height: 22px;
+        }
+    }
+}

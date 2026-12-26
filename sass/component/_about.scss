@@ -1,0 +1,39 @@
+.about {
+    margin-top: 120px;
+    padding: 50px 0 54px;
+    background: $dark-color url('../images/about-bg.jpg') center bottom / cover no-repeat;
+    color: $second-title-color;
+
+    &__headline {
+        @include big-title;
+        margin-bottom: 44px;
+        color: $main-color;
+        text-align: center;
+    }
+
+    &__text {
+        font-size: 18px;
+        line-height: 27px;
+        letter-spacing: 0.5px;
+
+        & + & {
+            margin-top: 27px;
+        }
+    }
+}
+
+@media (max-width: 600px) {
+    .about {
+        margin-top: 70px;
+
+        &__headline {
+            font-size: 22px;
+            line-height: 30px;
+        }
+
+        &__text {
+            font-size: 15px;
+            line-height: 24px;
+        }
+    }
+}

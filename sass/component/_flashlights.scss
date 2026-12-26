@@ -1,0 +1,80 @@
+.flashlights {
+    padding-top: 120px;
+
+    &__list {
+        display: flex;
+        gap: 46px;
+    }
+
+    &__item {
+        position: relative;
+        width: 50%;
+        min-height: 293px;
+        padding: 32px 30px;
+        overflow: hidden;
+        background-color: $bg-color;
+        box-shadow: $shadow;
+    }
+
+    &__title {
+        @include card-title;
+        @include yellow-line;
+    }
+
+    &__text {
+        width: 340px;
+        max-width: 60%;
+        margin-top: 34px;
+        font-size: 18px;
+        line-height: 27px;
+    }
+
+    &__button {
+        @include yellow-button;
+        width: 316px;
+        max-width: 55%;
+        margin-top: 46px;
+    }
+
+    &__img {
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        z-index: 0;
+        height: auto;
+    }
+
+    &__title, &__text, &__button {
+        position: relative;
+        z-index: 1;
+    }
+}
+
+@media (max-width: 1240px) {
+    .flashlights__list {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .flashlights__item {
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .flashlights {
+        padding-top: 70px;
+
+        &__title {
+            font-size: 20px;
+        }
+
+        &__text {
+            font-size: 16px;
+        }
+
+        &__img {
+            max-width: 42%;
+        }
+    }
+}

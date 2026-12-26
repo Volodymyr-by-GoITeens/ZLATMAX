@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZLATMAX — магазин ножів та спорядження</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/main.css">
+</head>
+<body>
+    <header class="header">
+        <div class="topbar">
+            <div class="container topbar__container">
+                <ul class="topbar__list">
+                    <li class="topbar__item"><a href="#" class="topbar__link">Про нас</a></li>
+                    <li class="topbar__item"><a href="#" class="topbar__link">Оплата та доставка</a></li>
+                    <li class="topbar__item"><a href="#" class="topbar__link">Новини</a></li>
+                    <li class="topbar__item"><a href="#" class="topbar__link">Контакти</a></li>
+                </ul>
+                <a href="#" class="topbar__account">
+                    <svg width="22" height="30"><use href="./images/icons.svg#user"></use></svg>
+                    Особистий кабінет
+                </a>
+            </div>
+        </div>
+
+        <div class="header__main">
+            <div class="container header__container">
+                <a href="index.html" class="header__logo">
+                    <img src="./images/logo.png" alt="ZLATMAX" width="195" height="48">
+                </a>
+                <form action="catalog.html" class="header__form">
+                    <input type="search" name="search" placeholder="Пошук" class="header__input" aria-label="Пошук товарів" autocomplete="off">
+                    <svg class="header__search-icon" width="18" height="18"><use href="./images/icons.svg#search"></use></svg>
+                </form>
+                <p class="header__city">
+                    <svg width="19" height="26"><use href="./images/icons.svg#pin"></use></svg>
+                    Київ
+                </p>
+                <div class="header__phone">
+                    <a href="tel:+380679341987" class="header__tel">+380 (67) 934-19-87</a>
+                    <button type="button" class="header__callback">Замовити дзвінок</button>
+                </div>
+                <a href="catalog.html?favorites=1" class="header__favorites" aria-label="Обране">
+                    <svg width="32" height="32"><use href="./images/icons.svg#heart"></use></svg>
+                    <span class="header__count header__count--favorites">0</span>
+                </a>
+                <button type="button" class="header__cart">
+                    <span class="header__cart-icon">
+                        <svg width="36" height="36"><use href="./images/icons.svg#cart"></use></svg>
+                        <span class="header__count header__count--cart">0</span>
+                    </span>
+                    <span>
+                        <span class="header__sum">0 ₴</span>
+                        <span class="header__order">Оформити замовлення</span>
+                    </span>
+                </button>
+            </div>
+        </div>
+
+        <nav class="nav">
+            <div class="container">
+                <ul class="nav__list">
+                    <li class="nav__item nav__item--menu">
+                        <a href="catalog.html" class="nav__link nav__link--active">Каталог ножів</a>
+                        <div class="menu">
+                          <div class="container menu__container">
+                            <div class="menu__column">
+                                <h3 class="menu__title">Категорія ножів</h3>
+                                <ul class="menu__list">
+                                    <li><a href="catalog.html?category=kitchen" class="menu__link">Обробні ножі</a></li>
+                                    <li><a href="catalog.html?category=tourist" class="menu__link">Туристичні ножі</a></li>
+                                    <li><a href="catalog.html?category=hunting" class="menu__link">Мисливські ножі</a></li>
+                                    <li><a href="catalog.html?search=Булат" class="menu__link">Булатні ножі</a></li>
+                                    <li><a href="catalog.html?search=Дамаськ" class="menu__link">Ножі з дамаської сталі</a></li>
+                                    <li><a href="catalog.html?category=fixed" class="menu__link">Тактичного призначення</a></li>
+                                    <li><a href="catalog.html?search=Метальн" class="menu__link">Метальні ножі</a></li>
+                                    <li><a href="catalog.html?search=Мачете" class="menu__link">Мачете та кукрі</a></li>
+                                    <li><a href="catalog.html?category=kitchen" class="menu__link">Кухонні ножі</a></li>
+                                </ul>
+                                <a href="catalog.html" class="menu__all">Переглянути всі</a>
+                            </div>
+                            <div class="menu__column">
+                                <h3 class="menu__title">Бренди та виробники</h3>
+                                <ul class="menu__list">
+                                    <li><a href="catalog.html?brand=Opinel" class="menu__link">Opinel</a></li>
+                                    <li><a href="catalog.html?brand=Victorinox" class="menu__link">Victorinox</a></li>
+                                    <li><a href="catalog.html?brand=Morakniv" class="menu__link">Morakniv</a></li>
+                                    <li><a href="catalog.html?brand=Buck" class="menu__link">Buck</a></li>
+                                    <li><a href="catalog.html?brand=Leatherman" class="menu__link">Leatherman</a></li>
+                                    <li><a href="catalog.html?brand=Spyderco" class="menu__link">Spyderco</a></li>
+                                    <li><a href="catalog.html?brand=Gerber" class="menu__link">Gerber</a></li>
+                                    <li><a href="catalog.html?brand=Kershaw" class="menu__link">Kershaw</a></li>
+                                    <li><a href="catalog.html?brand=Wüsthof" class="menu__link">Wüsthof</a></li>
+                                    <li><a href="catalog.html?brand=Work%20Sharp" class="menu__link">Work Sharp</a></li>
+                                </ul>
+                                <a href="catalog.html" class="menu__all">Переглянути всі</a>
+                            </div>
+                            <div class="menu__column">
+                                <h3 class="menu__title">Ножі за марками сталі</h3>
+                                <ul class="menu__list">
+                                    <li><a href="catalog.html?search=40х102С2М" class="menu__link">Ножі зі сталі 40х102С2М</a></li>
+                                    <li><a href="catalog.html?search=95х18" class="menu__link">Ножі зі сталі 95х18</a></li>
+                                    <li><a href="catalog.html?search=100х13м" class="menu__link">Ножі зі сталі 100х13м</a></li>
+                                    <li><a href="catalog.html?search=110х18м-ШД" class="menu__link">Ножі зі сталі 110х18м-ШД</a></li>
+                                    <li><a href="catalog.html?search=ЭИ-107%20ТЦ" class="menu__link">Ножі зі сталі ЭИ-107 ТЦ</a></li>
+                                    <li><a href="catalog.html?search=50х14МФ" class="menu__link">Ножі зі сталі 50х14МФ</a></li>
+                                    <li><a href="catalog.html?search=AUS-8" class="menu__link">Ножі зі сталі AUS-8</a></li>
+                                    <li><a href="catalog.html?search=К340" class="menu__link">Ножі зі сталі К340</a></li>
+                                    <li><a href="catalog.html?search=M390" class="menu__link">Ножі зі сталі M390</a></li>
+                                    <li><a href="catalog.html?search=ЭП-766" class="menu__link">Ножі зі сталі ЭП-766</a></li>
+                                </ul>
+                                <a href="catalog.html" class="menu__all">Переглянути всі</a>
+                            </div>
+                            <div class="menu__column">
+                                <h3 class="menu__title">Заточування та полірування ножів</h3>
+                                <ul class="menu__list">
+                                    <li><a href="catalog.html?category=care" class="menu__link">Полірувальна паста</a></li>
+                                    <li><a href="catalog.html?category=care" class="menu__link">Алмазна паста</a></li>
+                                    <li><a href="catalog.html?category=care" class="menu__link">Бруски та камені для заточування</a></li>
+                                    <li><a href="catalog.html?category=care" class="menu__link">Системи заточування</a></li>
+                                </ul>
+                                <a href="catalog.html?category=care" class="menu__all">Переглянути всі</a>
+                            </div>
+                            <div class="menu__column">
+                                <h3 class="menu__title">Ножова майстерня</h3>
+                                <ul class="menu__list">
+                                    <li><a href="catalog.html?category=care" class="menu__link">Ножові клинки</a></li>
+                                    <li><a href="catalog.html?category=care" class="menu__link">Заготовки для ножів</a></li>
+                                    <li><a href="catalog.html?category=care" class="menu__link">Литво для ножів</a></li>
+                                    <li><a href="catalog.html?category=care" class="menu__link">Матеріали для руків’їв</a></li>
+                                    <li><a href="catalog.html?category=care" class="menu__link">Догляд за руків’ями ножів</a></li>
+                                </ul>
+                                <a href="catalog.html?category=care" class="menu__all">Переглянути всі</a>
+                            </div>
+                          </div>
+                        </div>
+                    </li>
+                    <li class="nav__item"><a href="catalog.html?category=fixed" class="nav__link">Клинкова зброя</a></li>
+                    <li class="nav__item"><a href="catalog.html?category=souvenirs" class="nav__link">Сувенірні вироби</a></li>
+                    <li class="nav__item"><a href="catalog.html?category=flashlights" class="nav__link">Ліхтарі ARMYTEK</a></li>
+                    <li class="nav__item"><a href="catalog.html?category=care" class="nav__link">Супутні товари</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="hero">
+            <div class="container hero__container">
+                <div class="hero__info">
+                    <h1 class="hero__headline"><b>Інтернет-магазин якісних</b><br>ножів та спорядження</h1>
+                    <p class="hero__text">Вітаємо у ZLATMAX! У каталозі знайдете ножі та спорядження для кухні, подорожей і повсякденних справ. Обирайте за призначенням, зручністю та матеріалами, що відповідають вашим потребам.</p>
+                    <a href="catalog.html" class="hero__button">Докладніше</a>
+                    <div class="hero__slider">
+                        <ul class="dots dots--light hero__dots"></ul>
+                        <p class="hero__number"><span class="hero__current">01</span>/4</p>
+                    </div>
+                </div>
+                <img src="./images/hero-knives.webp" alt="Набір кухонних ножів у дерев’яній підставці" class="hero__img" width="610" height="541">
+            </div>
+            <div class="container">
+                <ul class="benefits">
+                    <li class="benefits__item">
+                        <img src="./images/icon-return.png" alt="" class="benefits__icon" height="70">
+                        <p class="benefits__text">Повернення товарів<br>за умовами продавця</p>
+                    </li>
+                    <li class="benefits__item">
+                        <img src="./images/icon-delivery.png" alt="" class="benefits__icon" height="70">
+                        <p class="benefits__text">Доставка Україною<br>зручним способом</p>
+                    </li>
+                    <li class="benefits__item">
+                        <img src="./images/icon-order.png" alt="" class="benefits__icon" height="86">
+                        <p class="benefits__text">Оформлення замовлення<br>без реєстрації</p>
+                    </li>
+                    <li class="benefits__item">
+                        <img src="./images/icon-discount.png" alt="" class="benefits__icon" height="73">
+                        <p class="benefits__text">Знижки для постійних<br>покупців</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="categories">
+            <div class="container">
+                <ul class="categories__list">
+                    <li class="categories__item">
+                        <h2 class="categories__title"><a href="catalog.html">Каталог ножів</a></h2>
+                        <ul class="categories__links">
+                            <li><a href="catalog.html?category=kitchen" class="categories__link">Обробні</a></li>
+                            <li><a href="catalog.html?category=tourist" class="categories__link">Туристичні</a></li>
+                            <li><a href="catalog.html?category=hunting" class="categories__link">Мисливські</a></li>
+                        </ul>
+                        <img src="./images/category-1.jpg" alt="" class="categories__img" width="166" loading="lazy">
+                    </li>
+                    <li class="categories__item">
+                        <h2 class="categories__title"><a href="catalog.html?category=fixed">Середньоклинкова зброя</a></h2>
+                        <ul class="categories__links">
+                            <li><a href="catalog.html?category=kitchen" class="categories__link">Обробні</a></li>
+                            <li><a href="catalog.html?category=tourist" class="categories__link">Туристичні</a></li>
+                            <li><a href="catalog.html?category=hunting" class="categories__link">Мисливські</a></li>
+                        </ul>
+                        <img src="./images/category-2.jpg" alt="" class="categories__img" width="145" loading="lazy">
+                    </li>
+                    <li class="categories__item">
+                        <h2 class="categories__title"><a href="catalog.html?category=swords">Довгоклинкова зброя</a></h2>
+                        <ul class="categories__links">
+                            <li><a href="catalog.html?category=kitchen" class="categories__link">Обробні</a></li>
+                            <li><a href="catalog.html?category=tourist" class="categories__link">Туристичні</a></li>
+                            <li><a href="catalog.html?category=hunting" class="categories__link">Мисливські</a></li>
+                        </ul>
+                        <img src="./images/category-3.jpg" alt="" class="categories__img" width="248" loading="lazy">
+                    </li>
+                    <li class="categories__item">
+                        <h2 class="categories__title"><a href="catalog.html?category=souvenirs">Сувенірні вироби</a></h2>
+                        <ul class="categories__links">
+                            <li><a href="catalog.html?category=kitchen" class="categories__link">Обробні</a></li>
+                            <li><a href="catalog.html?category=tourist" class="categories__link">Туристичні</a></li>
+                            <li><a href="catalog.html?category=hunting" class="categories__link">Мисливські</a></li>
+                        </ul>
+                        <img src="./images/category-4.jpg" alt="" class="categories__img" width="186" loading="lazy">
+                    </li>
+                    <li class="categories__item">
+                        <h2 class="categories__title"><a href="catalog.html?category=care">Супутні товари</a></h2>
+                        <ul class="categories__links">
+                            <li><a href="catalog.html?category=kitchen" class="categories__link">Обробні</a></li>
+                            <li><a href="catalog.html?category=tourist" class="categories__link">Туристичні</a></li>
+                            <li><a href="catalog.html?category=hunting" class="categories__link">Мисливські</a></li>
+                        </ul>
+                        <img src="./images/category-5.jpg" alt="" class="categories__img" width="256" loading="lazy">
+                    </li>
+                    <li class="categories__item">
+                        <h2 class="categories__title"><a href="catalog.html?category=care">Ножова майстерня</a></h2>
+                        <ul class="categories__links">
+                            <li><a href="catalog.html?category=kitchen" class="categories__link">Обробні</a></li>
+                            <li><a href="catalog.html?category=tourist" class="categories__link">Туристичні</a></li>
+                            <li><a href="catalog.html?category=hunting" class="categories__link">Мисливські</a></li>
+                        </ul>
+                        <img src="./images/category-6.jpg" alt="" class="categories__img" width="287" loading="lazy">
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="products" id="hits">
+            <div class="container">
+                <div class="products__top">
+                    <h2 class="products__headline">Хіти продажів</h2>
+                    <a href="catalog.html" class="products__more">Перейти до каталогу <svg width="10" height="16"><use href="./images/icons.svg#arrow"></use></svg></a>
+                </div>
+                <ul class="products__list"></ul>
+                <ul class="dots"></ul>
+            </div>
+        </section>
+
+        <section class="products products--dark" id="new">
+            <div class="container products__container">
+                <div class="products__info">
+                    <h2 class="products__headline">Новинки</h2>
+                    <p class="products__text">Вітаємо у ZLATMAX! У каталозі знайдете ножі та спорядження для кухні, подорожей і повсякденних справ. Обирайте за призначенням, зручністю та матеріалами, що відповідають вашим потребам.</p>
+                    <a href="catalog.html" class="products__more products__more--yellow">Більше новинок <svg width="10" height="16"><use href="./images/icons.svg#arrow"></use></svg></a>
+                </div>
+                <div class="products__slider">
+                    <ul class="products__list"></ul>
+                    <ul class="dots dots--light"></ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="products" id="multitools">
+            <div class="container">
+                <div class="products__top">
+                    <h2 class="products__headline">Мультитули</h2>
+                    <a href="catalog.html?category=multitool" class="products__more">Усі акції <svg width="10" height="16"><use href="./images/icons.svg#arrow"></use></svg></a>
+                </div>
+                <ul class="products__list"></ul>
+                <ul class="dots"></ul>
+            </div>
+        </section>
+
+        <section class="products" id="classic">
+            <div class="container">
+                <div class="products__top">
+                    <h2 class="products__headline">Класика</h2>
+                    <a href="catalog.html" class="products__more">Усі акції <svg width="10" height="16"><use href="./images/icons.svg#arrow"></use></svg></a>
+                </div>
+                <ul class="products__list"></ul>
+                <ul class="dots"></ul>
+            </div>
+        </section>
+
+        <section class="products products--dark" id="new-more">
+            <div class="container products__container">
+                <div class="products__info">
+                    <h2 class="products__headline">Новинки</h2>
+                    <p class="products__text">Вітаємо у ZLATMAX! У каталозі знайдете ножі та спорядження для кухні, подорожей і повсякденних справ. Обирайте за призначенням, зручністю та матеріалами, що відповідають вашим потребам.</p>
+                    <a href="catalog.html" class="products__more products__more--yellow">Більше новинок <svg width="10" height="16"><use href="./images/icons.svg#arrow"></use></svg></a>
+                </div>
+                <div class="products__slider">
+                    <ul class="products__list"></ul>
+                    <ul class="dots dots--light"></ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="products" id="hiking">
+            <div class="container">
+                <div class="products__top">
+                    <h2 class="products__headline">Для походу</h2>
+                    <a href="catalog.html?category=tourist" class="products__more">Усі акції <svg width="10" height="16"><use href="./images/icons.svg#arrow"></use></svg></a>
+                </div>
+                <ul class="products__list"></ul>
+                <ul class="dots"></ul>
+            </div>
+        </section>
+
+        <section class="products" id="sale">
+            <div class="container">
+                <div class="products__top">
+                    <h2 class="products__headline">Акції</h2>
+                    <a href="catalog.html" class="products__more">Усі акції <svg width="10" height="16"><use href="./images/icons.svg#arrow"></use></svg></a>
+                </div>
+                <ul class="products__list"></ul>
+                <ul class="dots"></ul>
+            </div>
+        </section>
+
+        <section class="articles">
+            <div class="container">
+                <h2 class="articles__headline">Наші статті</h2>
+                <ul class="articles__list">
+                    <li class="articles__item">
+                        <a href="#" class="articles__link">
+                            <img src="./images/article-1.jpg" alt="" class="articles__img" width="375" height="200" loading="lazy">
+                            <h3 class="articles__title">Усе про ножі: як правильно обрати</h3>
+                            <p class="articles__date">24.07.2026</p>
+                        </a>
+                    </li>
+                    <li class="articles__item">
+                        <a href="#" class="articles__link">
+                            <img src="./images/article-2.jpg" alt="" class="articles__img" width="375" height="200" loading="lazy">
+                            <h3 class="articles__title">Як правильно обрати ліхтар</h3>
+                            <p class="articles__date">14.06.2026</p>
+                        </a>
+                    </li>
+                    <li class="articles__item">
+                        <a href="#" class="articles__link">
+                            <img src="./images/article-3.jpg" alt="" class="articles__img" width="375" height="200" loading="lazy">
+                            <h3 class="articles__title">Кухонні ножі для господинь</h3>
+                            <p class="articles__date">04.05.2026</p>
+                        </a>
+                    </li>
+                    <li class="articles__item">
+                        <a href="#" class="articles__link">
+                            <img src="./images/article-4.jpg" alt="" class="articles__img" width="375" height="200" loading="lazy">
+                            <h3 class="articles__title">Кухонні ножі для господинь</h3>
+                            <p class="articles__date">14.04.2026</p>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="flashlights">
+            <div class="container">
+                <ul class="flashlights__list">
+                    <li class="flashlights__item">
+                        <h2 class="flashlights__title">Тактичні ліхтарі</h2>
+                        <p class="flashlights__text">Оберіть ніж для щоденних справ, подорожей або роботи на кухні.</p>
+                        <a href="catalog.html?category=flashlights" class="flashlights__button">Докладніше</a>
+                        <img src="./images/flashlight-1.jpg" alt="" class="flashlights__img" width="308" loading="lazy">
+                    </li>
+                    <li class="flashlights__item">
+                        <h2 class="flashlights__title">Налобні мультиліхтарі</h2>
+                        <p class="flashlights__text">Оберіть ніж для щоденних справ, подорожей або роботи на кухні.</p>
+                        <a href="catalog.html?category=flashlights" class="flashlights__button">Докладніше</a>
+                        <img src="./images/flashlight-2.jpg" alt="" class="flashlights__img" width="320" loading="lazy">
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="products" id="edc">
+            <div class="container">
+                <div class="products__top">
+                    <h2 class="products__headline">EDC</h2>
+                    <a href="catalog.html?category=edc" class="products__more">Перейти до каталогу <svg width="10" height="16"><use href="./images/icons.svg#arrow"></use></svg></a>
+                </div>
+                <ul class="products__list"></ul>
+                <ul class="dots"></ul>
+            </div>
+        </section>
+
+        <section class="about">
+            <div class="container">
+                <h2 class="about__headline">Інтернет-магазин ножів ZLATMAX</h2>
+                <p class="about__text">У каталозі ZLATMAX представлені ножі та спорядження для кухні, господарських справ, туризму, риболовлі й полювання. Почніть із призначення ножа: різні завдання потребують різних інструментів. Для повсякденного використання важливі зручність руків’я, контроль під час різання та безпечне зберігання. Порівнюйте підтверджені характеристики конкретної моделі: форму й розміри клинка, матеріал сталі, будову руків’я та вимоги до догляду. Складані й метальні моделі добирайте з урахуванням умов використання, навичок і правил безпеки. Вища ціна сама по собі не гарантує кращого вибору. Щоб звузити пошук, визначте свої завдання та порівняйте відповідні моделі. Гарантію, умови повернення, оплати й доставки уточнюйте у продавця перед купівлею.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__row">
+                <div class="footer__column">
+                    <h3 class="footer__title">Інформація</h3>
+                    <ul class="footer__list">
+                        <li><a href="#" class="footer__link">Як обрати ніж<br>для дому та подорожей<br>в Україні</a></li>
+                        <li><a href="#" class="footer__link">Ножові сталі</a></li>
+                        <li><a href="#" class="footer__link">Про нас</a></li>
+                        <li><a href="#" class="footer__link">Умови оплати<br>та доставки</a></li>
+                        <li><a href="#" class="footer__link">Політика<br>конфіденційності</a></li>
+                    </ul>
+                </div>
+                <div class="footer__column">
+                    <h3 class="footer__title">Служба підтримки</h3>
+                    <ul class="footer__list">
+                        <li><a href="#" class="footer__link">Контактна інформація</a></li>
+                        <li><a href="#" class="footer__link">Повернення товару</a></li>
+                        <li><a href="#" class="footer__link">Мапа сайту</a></li>
+                    </ul>
+                </div>
+                <div class="footer__column">
+                    <h3 class="footer__title">Додатково</h3>
+                    <ul class="footer__list">
+                        <li><a href="#" class="footer__link">Подарункові сертифікати</a></li>
+                        <li><a href="#" class="footer__link">Партнери</a></li>
+                        <li><a href="index.html#sale" class="footer__link">Товари зі знижкою</a></li>
+                    </ul>
+                </div>
+                <div class="footer__column">
+                    <h3 class="footer__title">Особистий кабінет</h3>
+                    <ul class="footer__list">
+                        <li><a href="#" class="footer__link">Особистий кабінет</a></li>
+                        <li><a href="#" class="footer__link">Історія замовлень</a></li>
+                        <li><a href="catalog.html?favorites=1" class="footer__link">Мої закладки</a></li>
+                        <li><a href="#subscribe" class="footer__link">Розсилка новин</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer__row">
+                <div class="footer__column">
+                    <h3 class="footer__title">Контакти (демо)</h3>
+                    <ul class="footer__contacts">
+                        <li class="footer__contact"><svg width="18" height="18"><use href="./images/icons.svg#phone"></use></svg><a href="tel:+380679341987" class="footer__link">+380 (67) 934-19-87</a></li>
+                        <li class="footer__contact"><svg width="18" height="18"><use href="./images/icons.svg#clock"></use></svg>Пн–Пт<br>09:00–18:00 (Київ)</li>
+                        <li class="footer__contact"><svg width="18" height="18"><use href="./images/icons.svg#pin"></use></svg>Київ,<br>вул. Прикладна, 1<br>(демоадреса)</li>
+                        <li class="footer__contact"><svg width="18" height="18"><use href="./images/icons.svg#mail"></use></svg><a href="mailto:info@example.com" class="footer__link">info@example.com</a></li>
+                    </ul>
+                    <ul class="footer__socials">
+                        <li><a href="#" aria-label="Facebook"><img src="./images/facebook.png" alt="" width="40" height="40"></a></li>
+                        <li><a href="#" aria-label="Viber"><img src="./images/viber.png" alt="" width="40" height="40"></a></li>
+                        <li><a href="#" aria-label="Telegram"><img src="./images/telegram.png" alt="" width="40" height="40"></a></li>
+                        <li><a href="#" aria-label="WhatsApp"><img src="./images/whatsapp.png" alt="" width="40" height="40"></a></li>
+                    </ul>
+                </div>
+                <div class="footer__column">
+                    <h3 class="footer__title">Корисні посилання</h3>
+                    <a href="#" class="footer__link">Способи оплати та доставки</a>
+                </div>
+                <div class="footer__column">
+                    <h3 class="footer__title">Про повернення</h3>
+                    <p class="footer__text">Перед купівлею ознайомтеся<br>з умовами повернення товару.<br>Строки та порядок повернення<br>уточнюйте <a href="#" class="footer__seller">у продавця.</a></p>
+                </div>
+                <div class="footer__column" id="subscribe">
+                    <h3 class="footer__title">Розсилка новин</h3>
+                    <p class="footer__text">Підпишіться на новини!</p>
+                    <form action="" class="subscribe" novalidate>
+                        <div class="subscribe__row">
+                            <input type="email" name="email" placeholder="info@example.com" class="subscribe__input" aria-label="Електронна пошта">
+                            <button type="submit" class="subscribe__button" aria-label="Підписатися"><svg width="10" height="18"><use href="./images/icons.svg#arrow"></use></svg></button>
+                        </div>
+                        <label class="subscribe__label">
+                            <input type="checkbox" name="agree" class="subscribe__checkbox">
+                            Я прочитав умови угоди та погоджуюся з ними
+                        </label>
+                        <p class="subscribe__message"></p>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p>Ціни, наявність, рейтинги, знижки, бонуси та контакти — демонстраційні дані.<br>Фото й описи моделей звірено з джерелами виробників та продавців.<br>Макет не є публічною офертою.</p>
+                <p>ZLATMAX — магазин ножів та спорядження</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="backdrop backdrop--hidden">
+        <div class="modal" role="dialog" aria-modal="true">
+            <button type="button" class="modal__close" aria-label="Закрити"><svg width="24" height="24"><use href="./images/icons.svg#close"></use></svg></button>
+            <div class="modal__content"></div>
+        </div>
+    </div>
+
+    <script src="./js/common.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+</html>
